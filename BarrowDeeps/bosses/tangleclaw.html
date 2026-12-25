@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2. Elder Tangleclaw — Barrow Deeps raid callouts</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="wrap top">
+  <h1><a href="../index.html">Barrow Deeps raid callouts</a></h1>
+  <p>WoW Forever, 10-player. The five bosses open without the Brooch of the Wardens.</p>
+</header>
+<nav class="bar" aria-label="Boss and role">
+  <div class="wrap">
+    <div class="tabs" id="tabs">
+      <a href="chillhowl.html" style="--c:#2586b5"><b>1</b>Chillhowl</a>
+      <a href="tangleclaw.html" style="--c:#b86c12" aria-current="true"><b>2</b>Tangleclaw</a>
+      <a href="spiders.html" style="--c:#5f8a1c"><b>3</b>Khalith &amp; Arrax</a>
+      <a href="amethrax.html" style="--c:#8450c4"><b>4</b>Amethrax</a>
+      <a href="well.html" style="--c:#16907f"><b>5</b>Well of Sorrow</a>
+      <a href="ravus-darlissa.html" style="--c:#b86c12"><b>6</b>Ravus &amp; Darlissa</a>
+      <a href="dellynar.html" style="--c:#8450c4"><b>7</b>Del'lynar</a>
+      <a href="sonya-darkhallow.html" style="--c:#2586b5"><b>8</b>Sonya</a>
+      <a href="umbrinoth.html" style="--c:#5f8a1c"><b>9</b>Umbrinoth (opt.)</a>
+    </div>
+    <div class="roles" id="roles">
+      <span>Show calls for</span>
+      <button type="button" data-role="all" aria-pressed="true">Everyone</button>
+      <button type="button" data-role="tank" aria-pressed="false">Tanks</button>
+      <button type="button" data-role="heal" aria-pressed="false">Healers</button>
+      <button type="button" data-role="dps" aria-pressed="false">DPS</button>
+    </div>
+  </div>
+</nav>
+<main class="wrap">
+<section class="boss" id="tangleclaw" style="--c:#b86c12">
+  <h2>2. Elder Tangleclaw</h2>
+  <p class="setup">Furbolg shaman. The fight is his totems, two per cast.</p>
+  <p class="wipe"><small>Wipe mechanic</small>At 30% he drops all four totems at once. Save cooldowns for it.</p>
+  <p class="chain-h">Totem kill order</p>
+  <ol class="order">
+    <li><strong>Fire</strong><span>Flame Nova hits the raid and gets 20% stronger every pulse.</span></li>
+    <li><strong>Wind</strong><span>While it lives, each boss melee hit stacks +10% attack speed.</span></li>
+    <li><strong>Water</strong><span>It keeps trapping random players in bubbles.</span></li>
+    <li><strong>Earth</strong><span>It keeps spawning small adds. They all die with the totem.</span></li>
+  </ol>
+  <p class="bubble"><strong>Bubbles jump the queue.</strong> A trapped player takes damage until the bubble itself is killed. Bubble on a melee or healer: kill it before anything else. Bubble on a ranged DPS: kill it after Wind, before the Water totem.</p>
+  <h3 class="sec-h">What to do</h3>
+  <ul class="calls">
+    <li data-r="all"><span class="who">Everyone</span><div><strong>Chain Lightning.</strong> Spread 5+ yds. It bounces up to 5 times between nearby players.</div></li>
+    <li data-r="dps"><span class="who dps">DPS</span><div><strong>Totems only take single-target spells.</strong> No AoE or cleave.</div></li>
+    <li data-r="tank"><span class="who tank">Tanks</span><div><strong>Pick up the Raging Rumblers.</strong> Hold the Earth totem's adds until the totem dies. Call for Wind if boss hits start to ramp.</div></li>
+    <li data-r="heal"><span class="who heal">Healers</span><div><strong>Watch the bubbled player and Fire stacks.</strong> Both ramp the longer DPS takes.</div></li>
+    <li data-r="all"><span class="who">Everyone</span><div><strong>Totemic Resurgence at 30%.</strong> All four totems at once. A totem already up is healed to full. After it, he goes back to two per cast.</div></li>
+  </ul>
+  <h3 class="sec-h">Abilities and how to beat them</h3>
+  <div class="abil">
+    <div><h4>Chain Lightning</h4><p><span>What it does</span>A bolt at a random player that bounces to nearby players up to 5 times.</p><p><span>How to beat it</span>Stay spread 5+ yds so it has nobody to bounce to.</p></div>
+    <div><h4>Summon Totem</h4><p><span>What it does</span>He places two totems of a random type with each cast.</p><p><span>How to beat it</span>Kill them in order: Fire, Wind, Water, Earth. Totems only take single-target spells.</p></div>
+    <div><h4>Fire Totem<small>Flame Nova</small></h4><p><span>What it does</span>Pulses damage to the raid. Every pulse adds a stack that makes the next Flame Nova 20% stronger.</p><p><span>How to beat it</span>Kill it first, before the stacks build.</p></div>
+    <div><h4>Wind Totem<small>Furious Assault</small></h4><p><span>What it does</span>While it lives, each of his melee hits gives him a stacking 10% attack speed.</p><p><span>How to beat it</span>Kill it second. The tank uses a defensive if the stacks climb.</p></div>
+    <div><h4>Water Totem<small>Crushing Waters</small></h4><p><span>What it does</span>From time to time it traps a random player in a bubble. They can't act and take damage until the bubble is killed.</p><p><span>How to beat it</span>Kill the bubble to free the player: at once on a melee or healer, after Wind on a ranged DPS. Then kill the totem to stop new bubbles.</p></div>
+    <div><h4>Earth Totem<small>Raging Rumblers</small></h4><p><span>What it does</span>Keeps summoning small, non-elite adds.</p><p><span>How to beat it</span>A tank picks the adds up. Kill the totem last, and every add dies with it.</p></div>
+    <div><h4>Totemic Resurgence</h4><p><span>What it does</span>At 30% health he places all four totems at once. Any totem already up is healed to full.</p><p><span>How to beat it</span>Save cooldowns for it and work through the same kill order. After it he returns to two totems per cast.</p></div>
+  </div>
+  <div class="macro"><div class="macro-h">Raid-warning macro <button type="button" class="copy">Copy</button></div>
+  <code>/rw TANGLECLAW: Spread 5yd. Totems: Fire &gt; Wind &gt; Water &gt; Earth, single-target only. Bubble on melee/healer = kill first, on ranged = after Wind. CDs at 30% (4 totems).</code></div>
+</section>
+</main>
+<footer class="wrap">
+  Checked on 12 Dec 2026 against the Method, Conquest Capped and Pull Plan boss guides, after the 10 Dec hotfixes. The raid opened on 9 Dec, so numbers may still change.
+  Use the left and right arrow keys to switch boss.
+</footer>
+<script src="../app.js" defer></script>
+</body>
+</html>

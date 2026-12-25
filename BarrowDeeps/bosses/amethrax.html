@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4. Amethrax — Barrow Deeps raid callouts</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="wrap top">
+  <h1><a href="../index.html">Barrow Deeps raid callouts</a></h1>
+  <p>WoW Forever, 10-player. The five bosses open without the Brooch of the Wardens.</p>
+</header>
+<nav class="bar" aria-label="Boss and role">
+  <div class="wrap">
+    <div class="tabs" id="tabs">
+      <a href="chillhowl.html" style="--c:#2586b5"><b>1</b>Chillhowl</a>
+      <a href="tangleclaw.html" style="--c:#b86c12"><b>2</b>Tangleclaw</a>
+      <a href="spiders.html" style="--c:#5f8a1c"><b>3</b>Khalith &amp; Arrax</a>
+      <a href="amethrax.html" style="--c:#8450c4" aria-current="true"><b>4</b>Amethrax</a>
+      <a href="well.html" style="--c:#16907f"><b>5</b>Well of Sorrow</a>
+      <a href="ravus-darlissa.html" style="--c:#b86c12"><b>6</b>Ravus &amp; Darlissa</a>
+      <a href="dellynar.html" style="--c:#8450c4"><b>7</b>Del'lynar</a>
+      <a href="sonya-darkhallow.html" style="--c:#2586b5"><b>8</b>Sonya</a>
+      <a href="umbrinoth.html" style="--c:#5f8a1c"><b>9</b>Umbrinoth (opt.)</a>
+    </div>
+    <div class="roles" id="roles">
+      <span>Show calls for</span>
+      <button type="button" data-role="all" aria-pressed="true">Everyone</button>
+      <button type="button" data-role="tank" aria-pressed="false">Tanks</button>
+      <button type="button" data-role="heal" aria-pressed="false">Healers</button>
+      <button type="button" data-role="dps" aria-pressed="false">DPS</button>
+    </div>
+  </div>
+</nav>
+<main class="wrap">
+<section class="boss" id="amethrax" style="--c:#8450c4">
+  <h2>4. Amethrax</h2>
+  <p class="setup">Two tanks. The same loop repeats all fight.</p>
+  <p class="wipe"><small>Wipe mechanic</small>No tank takes three Crystal Breakers in a row. Each one makes the next hit 50% harder.</p>
+  <p class="chain-h">The loop</p>
+  <ol class="chain"><li>Two Geode Pulses</li><li>Giant crystal</li><li>Three Crystal Breakers</li><li>Giant crystal</li></ol>
+  <h3 class="sec-h">What to do</h3>
+  <ul class="calls">
+    <li data-r="tank"><span class="who tank">Tanks</span><div><strong>Back to the outer wall.</strong> Crystal Breaker is a frontal cone with a knockback. The wall keeps you in place and the boss facing away from the raid.</div></li>
+    <li data-r="tank"><span class="who tank">Tanks</span><div><strong>Taunt after each Crystal Breaker.</strong> Jagged Wounds adds 50% to the next one you take. Two in a row needs a defensive.</div></li>
+    <li data-r="dps heal"><span class="who">DPS, Healers</span><div><strong>Stay behind or beside him.</strong> In front, you get punched and thrown.</div></li>
+    <li data-r="heal"><span class="who heal">Healers</span><div><strong>Geode Pulse, twice.</strong> A raid-wide hit and then 5 seconds of ticks, each time. Top everyone between the two and don't spend every cooldown on the first.</div></li>
+    <li data-r="all"><span class="who">Everyone</span><div><strong>Giant crystal (Unstable Amethyst).</strong> He draws the small crystals in, or blasts them out, and a giant crystal is left in the room. Anyone near it takes about 625 Arcane a second. Move off it at once and follow the tank to clean ground.</div></li>
+    <li data-r="tank"><span class="who tank">Tanks</span><div><strong>Drag the boss away from each new crystal.</strong> Walk him clockwise along the wall to clean ground, back still to the wall, and the raid follows.</div></li>
+    <li data-r="all"><span class="who">Everyone</span><div><strong>The crystals stay.</strong> Two drop every loop, so a slow kill runs out of clean floor. Always rotate the same way and don't waste space.</div></li>
+  </ul>
+  <h3 class="sec-h">Abilities and how to beat them</h3>
+  <div class="abil">
+    <div><h4>Geode Pulse</h4><p><span>What it does</span>A 1.9-second cast. The crystals in the room burst for about 1,250 Arcane damage to the raid, then about 156 a second for 5 seconds. He casts it twice in a row.</p><p><span>How to beat it</span>A pure healing check. Top everyone between the two pulses and keep a group cooldown for the second.</p></div>
+    <div><h4>Amethyst Attunement</h4><p><span>What it does</span>A 3-second cast after the Geode Pulses. He draws the small crystals in from around the room and forms a giant Unstable Amethyst.</p><p><span>How to beat it</span>Move away as soon as the giant crystal forms. The tank drags him clockwise along the wall and the raid follows.</p></div>
+    <div><h4>Amethyst Expulsion</h4><p><span>What it does</span>A 3-second cast after the Crystal Breakers. Small amethysts explode out from him and a second giant Unstable Amethyst forms.</p><p><span>How to beat it</span>Same move: leave the crystal, tank drags clockwise, raid follows.</p></div>
+    <div><h4>Unstable Amethyst</h4><p><span>What it does</span>The giant crystal stays in the room and deals about 625 Arcane damage a second to anyone near it.</p><p><span>How to beat it</span>Get out of its area at once. Don't waste floor, because crystals pile up and a slow kill runs out of clean ground.</p></div>
+    <div><h4>Crystal Breaker</h4><p><span>What it does</span>A 1-second cast. About 7,800 Physical damage in a cone in front of him, with a knockback. Three per loop.</p><p><span>How to beat it</span>The active tank stands with their back to the wall, so the knockback goes nowhere. Everyone else stays behind or beside him.</p></div>
+    <div><h4>Jagged Wounds</h4><p><span>What it does</span>Left on the tank by Crystal Breaker. The next Crystal Breaker hits that tank 50% harder.</p><p><span>How to beat it</span>The other tank taunts right after each punch. Nobody takes three in a row, and two in a row needs a defensive.</p></div>
+  </div>
+  <div class="macro"><div class="macro-h">Raid-warning macro <button type="button" class="copy">Copy</button></div>
+  <code>/rw AMETHRAX: Tank back to wall, taunt after each Crystal Breaker. Everyone else behind or beside. Heal 2x Geode Pulse. Giant crystal: tank drags boss clockwise along the wall, raid follows.</code></div>
+</section>
+</main>
+<footer class="wrap">
+  Checked on 12 Dec 2026 against the Method, Conquest Capped and Pull Plan boss guides, after the 10 Dec hotfixes. The raid opened on 9 Dec, so numbers may still change.
+  Use the left and right arrow keys to switch boss.
+</footer>
+<script src="../app.js" defer></script>
+</body>
+</html>

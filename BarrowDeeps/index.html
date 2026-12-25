@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barrow Deeps raid callouts</title>
+<meta name="claude:search" content="Quick raid callouts for all eight Barrow Deeps bosses and optional Umbrinoth in WoW Forever. Choose a boss to view its strategy, role calls, abilities, and raid-warning macro.">
+<link rel="stylesheet" href="styles.css">
+<style>
+.boss-index{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin:20px 0;padding:0;list-style:none}
+.boss-index li{border:1px solid var(--line);border-left:5px solid var(--c);border-radius:8px;background:var(--surface)}
+.boss-index a{display:flex;flex-direction:column;gap:4px;padding:12px 14px;text-decoration:none}
+.boss-index a:hover{text-decoration:underline}
+.boss-index span{color:var(--muted);font-size:14px}
+.raid-note{margin:0 0 20px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="wrap top">
+  <h1>Barrow Deeps raid callouts</h1>
+  <p>WoW Forever, 10-player. The first five bosses are open initially; the next three require the Brooch of the Wardens. Umbrinoth is an optional encounter after Sonya.</p>
+</header>
+<main class="wrap">
+  <p class="raid-note">Choose a boss for role-filtered callouts, mechanics, and a raid-warning macro.</p>
+  <ul class="boss-index">
+      <li style="--c:#2586b5"><a href="bosses/chillhowl.html"><b>Chillhowl</b><span>Boss 1</span></a></li>
+      <li style="--c:#b86c12"><a href="bosses/tangleclaw.html"><b>Elder Tangleclaw</b><span>Boss 2</span></a></li>
+      <li style="--c:#5f8a1c"><a href="bosses/spiders.html"><b>Khalith &amp; Broodweaver Arrax</b><span>Boss 3</span></a></li>
+      <li style="--c:#8450c4"><a href="bosses/amethrax.html"><b>Amethrax</b><span>Boss 4</span></a></li>
+      <li style="--c:#16907f"><a href="bosses/well.html"><b>Well of Sorrow</b><span>Boss 5</span></a></li>
+      <li style="--c:#b86c12"><a href="bosses/ravus-darlissa.html"><b>Ravus and Darlissa</b><span>Boss 6 · Brooch required</span></a></li>
+      <li style="--c:#8450c4"><a href="bosses/dellynar.html"><b>Del'lynar Songwood</b><span>Boss 7 · Brooch required</span></a></li>
+      <li style="--c:#2586b5"><a href="bosses/sonya-darkhallow.html"><b>Sonya Darkhallow</b><span>Boss 8 · Brooch required</span></a></li>
+      <li style="--c:#5f8a1c"><a href="bosses/umbrinoth.html"><b>Umbrinoth</b><span>Optional · after Sonya</span></a></li>
+  </ul>
+</main>
+<footer class="wrap">
+  The first five boss summaries were checked on 12 Dec 2026. Added encounter strategies are cross-checked against the linked Method and Conquest Capped guides. Mechanics can change with hotfixes.
+</footer>
+</body>
+</html>
