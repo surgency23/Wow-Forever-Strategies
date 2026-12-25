@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Choose a WoW Forever raid guide for Barrow Deeps or Hyjal Summit.">
+<title>WoW Forever Raid Guides</title>
+<style>
+:root{color-scheme:dark;--bg:#101820;--surface:#182630;--line:#344650;--text:#edf3f4;--muted:#a9b8bf;--accent:#69c6b0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.wrap{width:min(900px,calc(100% - 32px));margin-inline:auto}
+header{padding:52px 0 24px}
+h1{margin:0;font-size:clamp(2rem,6vw,3rem);line-height:1.1}
+header p{margin:12px 0 0;color:var(--muted)}
+main{padding:12px 0 56px}
+.raids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.raid{display:flex;flex-direction:column;min-height:210px;padding:22px;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;background:var(--surface);color:inherit;text-decoration:none;transition:transform .15s ease,border-color .15s ease}
+.raid:hover,.raid:focus-visible{transform:translateY(-2px);border-color:var(--accent)}
+.raid h2{margin:0;font-size:1.5rem}
+.raid p{margin:10px 0;color:var(--muted)}
+.raid span{margin-top:auto;color:var(--accent);font-weight:700}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+footer{padding:0 0 24px;color:var(--muted);font-size:.875rem}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>WoW Forever Raid Guides</h1>
+  <p>Choose a raid to browse boss strategies, role callouts, mechanics, and raid-warning macros.</p>
+</header>
+<main class="wrap">
+  <nav class="raids" aria-label="Raid guides">
+    <a class="raid" href="BarrowDeeps/index.html">
+      <h2>Barrow Deeps</h2>
+      <p>10-player raid guide with strategies for the main encounters and optional Umbrinoth.</p>
+      <span>Browse 9 encounter guides →</span>
+    </a>
+    <a class="raid" href="Hyjal/index.html">
+      <h2>Hyjal Summit</h2>
+      <p>20-player raid guide with role-filtered callouts for all 13 bosses.</p>
+      <span>Browse 13 boss guides →</span>
+    </a>
+  </nav>
+</main>
+<footer class="wrap">Select a raid above to get started.</footer>
+</body>
+</html>
